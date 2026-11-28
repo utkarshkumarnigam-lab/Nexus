@@ -12,9 +12,9 @@ import type {
 export const USERS: User[] = [
   {
     id: 'u1',
-    name: 'Jordan Chen',
-    email: 'jordan@nexus.dev',
-    avatar: 'JC',
+    name: 'Utkarsh Nigam',
+    email: 'utkarsh@nexus.dev',
+    avatar: 'UN',
     role: 'Product Manager',
     department: 'Product',
   },
@@ -67,9 +67,9 @@ export const CURRENT_USER: User = USERS[0];
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'u1',
-    name: 'Jordan Chen',
-    email: 'jordan@nexus.dev',
-    avatar: 'JC',
+    name: 'Utkarsh Nigam',
+    email: 'utkarsh@nexus.dev',
+    avatar: 'UN',
     role: 'Product Manager',
     department: 'Product',
     status: 'active',
@@ -153,7 +153,7 @@ export const PROJECTS: Project[] = [
     members: [USERS[0], USERS[1], USERS[3], USERS[4]],
     tasksTotal: 84,
     tasksCompleted: 57,
-    color: '#6366f1',
+    color: '#d4d4d4',
     priority: 'critical',
   },
   {
@@ -167,7 +167,7 @@ export const PROJECTS: Project[] = [
     members: [USERS[2], USERS[1], USERS[5]],
     tasksTotal: 56,
     tasksCompleted: 23,
-    color: '#8b5cf6',
+    color: '#a3a3a3',
     priority: 'high',
   },
   {
@@ -181,7 +181,7 @@ export const PROJECTS: Project[] = [
     members: [USERS[4], USERS[1], USERS[3]],
     tasksTotal: 32,
     tasksCompleted: 27,
-    color: '#06b6d4',
+    color: '#737373',
     priority: 'high',
   },
   {
@@ -195,7 +195,7 @@ export const PROJECTS: Project[] = [
     members: [USERS[0], USERS[2], USERS[3]],
     tasksTotal: 48,
     tasksCompleted: 7,
-    color: '#f59e0b',
+    color: '#525252',
     priority: 'medium',
   },
   {

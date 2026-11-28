@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0f0f12;
-  --color-surface: #16161d;
-  --color-surface-elevated: #1e1e28;
-  --color-border: #2a2a38;
-  --color-border-subtle: #1f1f2e;
-  --color-text-primary: #f0f0ff;
-  --color-text-secondary: #9898b3;
-  --color-text-muted: #5a5a78;
-  --color-accent: #6366f1;
-  --color-accent-hover: #818cf8;
-  --color-accent-subtle: #1e1e3f;
-  --color-success: #22c55e;
+  --color-background: #0a0a0a;
+  --color-surface: #111111;
+  --color-surface-elevated: #1a1a1a;
+  --color-border: #2a2a2a;
+  --color-border-subtle: #1f1f1f;
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #a0a0a0;
+  --color-text-muted: #606060;
+  --color-accent: #e5e5e5;
+  --color-accent-hover: #ffffff;
+  --color-accent-subtle: #1f1f1f;
+  --color-success: #4ade80;
   --color-success-subtle: #052e16;
-  --color-warning: #f59e0b;
+  --color-warning: #facc15;
   --color-warning-subtle: #1c1407;
-  --color-danger: #ef4444;
+  --color-danger: #f87171;
   --color-danger-subtle: #1c0505;
 
   /* Light theme overrides applied via .light class */
@@ -28,44 +28,44 @@
   --radius-lg: 0.75rem;
   --radius-xl: 1rem;
 
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.6);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.6), 0 2px 4px -2px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.6), 0 4px 6px -4px rgb(0 0 0 / 0.6);
 }
 
-/* ─── Root / Dark (default) ─── */
+/* ─── Root / Dark (default) — Pure monochrome ─── */
 :root {
-  --bg: #0f0f12;
-  --surface: #16161d;
-  --surface-el: #1e1e28;
-  --border: #2a2a38;
-  --border-sub: #1f1f2e;
-  --txt: #f0f0ff;
-  --txt-2: #9898b3;
-  --txt-m: #5a5a78;
-  --accent: #6366f1;
-  --accent-h: #818cf8;
-  --accent-s: rgba(99, 102, 241, 0.12);
-  --success: #22c55e;
-  --warning: #f59e0b;
-  --danger: #ef4444;
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --surface-el: #1a1a1a;
+  --border: #2a2a2a;
+  --border-sub: #1f1f1f;
+  --txt: #f5f5f5;
+  --txt-2: #a0a0a0;
+  --txt-m: #606060;
+  --accent: #e5e5e5;
+  --accent-h: #ffffff;
+  --accent-s: rgba(229, 229, 229, 0.08);
+  --success: #4ade80;
+  --warning: #facc15;
+  --danger: #f87171;
   --sidebar-w: 240px;
   --topbar-h: 60px;
 }
 
-/* ─── Light theme ─── */
+/* ─── Light theme — crisp white & grey ─── */
 .light {
-  --bg: #f8f8fc;
+  --bg: #f9f9f9;
   --surface: #ffffff;
-  --surface-el: #f3f3fa;
-  --border: #e2e2f0;
-  --border-sub: #ebebf5;
-  --txt: #0f0f1a;
-  --txt-2: #55556e;
-  --txt-m: #9898b3;
-  --accent: #4f46e5;
-  --accent-h: #4338ca;
-  --accent-s: rgba(79, 70, 229, 0.08);
+  --surface-el: #f2f2f2;
+  --border: #e0e0e0;
+  --border-sub: #ebebeb;
+  --txt: #0a0a0a;
+  --txt-2: #555555;
+  --txt-m: #999999;
+  --accent: #1a1a1a;
+  --accent-h: #000000;
+  --accent-s: rgba(0, 0, 0, 0.06);
   --success: #16a34a;
   --warning: #d97706;
   --danger: #dc2626;
