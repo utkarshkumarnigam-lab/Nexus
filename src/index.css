@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f0f12;
+  --color-surface: #16161d;
+  --color-surface-elevated: #1e1e28;
+  --color-border: #2a2a38;
+  --color-border-subtle: #1f1f2e;
+  --color-text-primary: #f0f0ff;
+  --color-text-secondary: #9898b3;
+  --color-text-muted: #5a5a78;
+  --color-accent: #6366f1;
+  --color-accent-hover: #818cf8;
+  --color-accent-subtle: #1e1e3f;
+  --color-success: #22c55e;
+  --color-success-subtle: #052e16;
+  --color-warning: #f59e0b;
+  --color-warning-subtle: #1c1407;
+  --color-danger: #ef4444;
+  --color-danger-subtle: #1c0505;
+
+  /* Light theme overrides applied via .light class */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+}
+
+/* ─── Root / Dark (default) ─── */
+:root {
+  --bg: #0f0f12;
+  --surface: #16161d;
+  --surface-el: #1e1e28;
+  --border: #2a2a38;
+  --border-sub: #1f1f2e;
+  --txt: #f0f0ff;
+  --txt-2: #9898b3;
+  --txt-m: #5a5a78;
+  --accent: #6366f1;
+  --accent-h: #818cf8;
+  --accent-s: rgba(99, 102, 241, 0.12);
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --sidebar-w: 240px;
+  --topbar-h: 60px;
+}
+
+/* ─── Light theme ─── */
+.light {
+  --bg: #f8f8fc;
+  --surface: #ffffff;
+  --surface-el: #f3f3fa;
+  --border: #e2e2f0;
+  --border-sub: #ebebf5;
+  --txt: #0f0f1a;
+  --txt-2: #55556e;
+  --txt-m: #9898b3;
+  --accent: #4f46e5;
+  --accent-h: #4338ca;
+  --accent-s: rgba(79, 70, 229, 0.08);
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--txt);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--txt-m);
+}
+
+/* ─── Utility classes used in components ─── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.card-elevated {
+  background: var(--surface-el);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.text-primary { color: var(--txt); }
+.text-secondary { color: var(--txt-2); }
+.text-muted { color: var(--txt-m); }
+.text-accent { color: var(--accent); }
+
+.bg-accent { background: var(--accent); }
+.bg-accent-subtle { background: var(--accent-s); }
+.bg-surface { background: var(--surface); }
+.bg-surface-elevated { background: var(--surface-el); }
+
+.border-default { border-color: var(--border); }
+.border-subtle { border-color: var(--border-sub); }
+
+/* ─── Focus ring ─── */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ─── Animations ─── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.2s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.15s ease-out;
+}
+
+/* ─── Markdown Prose (AI page) ──────────────────────────────── */
+.prose-nexus .md-h1 { font-size: 1.125rem; font-weight: 700; color: var(--txt); margin: 1rem 0 0.5rem; }
+.prose-nexus .md-h2 { font-size: 1rem; font-weight: 600; color: var(--txt); margin: 0.875rem 0 0.4rem; }
+.prose-nexus .md-h3 { font-size: 0.875rem; font-weight: 600; color: var(--txt); margin: 0.75rem 0 0.35rem; }
+.prose-nexus .md-p { margin: 0.25rem 0; color: var(--txt); line-height: 1.6; }
+.prose-nexus .md-ul { list-style: disc; padding-left: 1.25rem; margin: 0.4rem 0; }
+.prose-nexus .md-ol { list-style: decimal; padding-left: 1.25rem; margin: 0.4rem 0; }
+.prose-nexus .md-li { margin: 0.2rem 0; color: var(--txt); line-height: 1.55; }
+.prose-nexus .md-hr { border: none; border-top: 1px solid var(--border); margin: 0.75rem 0; }
+.prose-nexus .md-blockquote { border-left: 3px solid var(--accent); padding-left: 0.75rem; color: var(--txt-2); font-style: italic; margin: 0.5rem 0; }
+.prose-nexus .inline-code { font-family: var(--font-mono, monospace); font-size: 0.8em; background: var(--surface-el); border: 1px solid var(--border); padding: 0.1em 0.4em; border-radius: 4px; color: var(--accent); }
+.prose-nexus .code-block { background: var(--surface-el); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem 1rem; overflow-x: auto; margin: 0.5rem 0; }
+.prose-nexus .code-block code { font-family: var(--font-mono, monospace); font-size: 0.8rem; color: var(--txt-2); white-space: pre; }
+.prose-nexus strong { font-weight: 600; color: var(--txt); }
+.prose-nexus em { font-style: italic; }
+.prose-nexus br { display: block; margin: 0.15rem 0; }
+
+/* ─── Accessibility: Reduced Motion ──────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-fade-in,
+  .animate-slide-in,
+  .animate-scale-in {
+    animation: none !important;
+  }
+
+  .animate-spin {
+    animation: none !important;
+  }
+}
+
+/* ─── Accessibility: Focus Indicators ───────────────────────────────────── */
+/* Ensure visible focus rings for keyboard users */
+:focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 2px !important;
+}
+
+/* Remove focus ring on mouse click but keep for keyboard */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── Accessibility: High Contrast Compatible Colors ─────────────────────── */
+/* Status indicators use both color AND shape/text, never color alone.
+   This CSS ensures text labels are always present alongside badges. */
+[data-status-badge]::before {
+  content: attr(data-status-label);
+  position: absolute;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* ─── Responsive: Prevent horizontal overflow ────────────────────────────── */
+html, body, #root {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Table responsive wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ─── Responsive: Mobile chart container ─────────────────────────────────── */
+.chart-container {
+  min-width: 0;
+  width: 100%;
+}
+
+/* ─── Performance: Contain paint for large card grids ───────────────────── */
+.project-card,
+.task-row,
+.member-card {
+  contain: layout style;
+}
