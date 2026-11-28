@@ -1,6 +1,12 @@
-# Nexus — Professional SaaS Project Management Dashboard
+# Nexus — AI-Powered Project Management Dashboard
 
 > A full-stack, AI-powered project management platform built with React 19, TypeScript, Zustand, FastAPI and Gemini 2.0 Flash.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-nexuses.vercel.app-black?style=for-the-badge&logo=vercel&logoColor=white)](https://nexuses.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshkumarnigam-lab/Nexus)
+
+**🔗 Live App:** https://nexuses.vercel.app
+**📁 GitHub Repo:** https://github.com/utkarshkumarnigam-lab/Nexus
 
 ---
 
