@@ -339,33 +339,6 @@ Test results (Phase 6 verified):
 
 ---
 
-## Deployment
-
-### Frontend — Vercel (recommended)
-
-1. Push to GitHub
-2. Import repository at [vercel.com/new](https://vercel.com/new)
-3. Framework preset: **Vite**
-4. Build command: `npm run build`
-5. Output directory: `dist`
-6. Add `vercel.json` for SPA routing (already included)
-
-### Backend — Render / Railway / Fly.io
-
-```bash
-# Render: add start command
-uvicorn main:app --host 0.0.0.0 --port $PORT
-
-# Environment variables to set in dashboard:
-GEMINI_API_KEY=...
-NEXUS_API_SECRET=...
-ALLOWED_ORIGINS=https://your-nexus.vercel.app
-```
-
-Full deployment guide: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
-
----
-
 ## Future Improvements
 
 1. **PostgreSQL persistence** — Replace localStorage with a proper database using Prisma or SQLAlchemy
